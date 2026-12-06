@@ -1,0 +1,4 @@
+supplier,currency,document,balance_minor
+North,INR,INV-101,35000
+North,INR,INV-102,15000
+North,INR,CR-7,-2500
